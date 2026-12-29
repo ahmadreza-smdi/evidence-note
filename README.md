@@ -1,6 +1,6 @@
 # Evidence Note
 
-**Keep the claim. Show the evidence.** An offline claim/source note editor by [Ahmadreza Samadi](https://a-samadi.com/about.html), for people reviewing evidence before property decisions.
+**Keep the claim. Show the evidence.** An offline claim/source note editor by [Ahmadreza Samadi](https://a-samadi.com/about.html), for reviewing evidence before a business or property decision.
 
 ![Evidence Note editor with a clearly labelled fictional example](docs/preview.png)
 
@@ -15,6 +15,14 @@ Record one claim, its source and dates, missing evidence and the next check. Exp
 3. Try the fictional example, or fill your own fields. Save JSON before closing or reloading. **Open saved JSON** restores a note locally.
 
 The example's property, source and dates are invented. It is not a company case study, valuation, model benchmark or professional assessment.
+
+## Which firms lead in AI adoption?
+
+[Check a claim against its citation](examples/ai-citation-audit/README.md) using Eurostat data. In Spain, large firms reported the highest AI use in 2026. Medium-sized firms gained the most percentage points. Small firms grew fastest relative to their 2025 share. **In 11 of 25 countries, the three questions had three different answers.**
+
+[Try the offline citation audit](https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html) · [All 50 comparisons](examples/ai-citation-audit/audit.csv) · [فارسی](examples/ai-citation-audit/README.fa.md) · [العربية](examples/ai-citation-audit/README.ar.md) · [Español](examples/ai-citation-audit/README.es.md)
+
+Choose a measure and a firm size, then save the result as JSON. Open it in Evidence Note to inspect the claim and the calculation. The exercise uses published data and an illustrative headline. The editor records your judgment and leaves source verification to you.
 
 ## Work through a property decision
 

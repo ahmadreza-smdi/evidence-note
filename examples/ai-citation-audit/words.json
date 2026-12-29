@@ -1,0 +1,53 @@
+{
+ "en": {
+  "title":"Who leads in AI adoption?",
+  "intro":"A report says one group leads. The source lists three rates. Which figure would you put in the headline?",
+  "geo":"Country","time":"Comparison","pick":"Which question did the report answer?","guess":"Choose a firm size to check its claim.",
+  "questions":["Highest final share","Largest point gain","Fastest relative growth"],
+  "formulas":["Compare the share of firms using AI in the final year.","Subtract the starting share from the final share. The difference is in percentage points.","Divide the point gain by the starting share and multiply by 100. A smaller starting share can mean faster growth."],
+  "labels":["Small","Medium","Large"],"sizes":"Firm size","unit":"Employees and self-employed people in the enterprise",
+  "gain":"Points","relative":"Relative","win":"Lead on the published figures","ok":"The figures support that choice.","no":"The figures put another group first.",
+  "weak":"A rounding check allows a tie or a different leader on this measure. Keep the published precision in the headline.",
+  "help":"A dot marks the leader in each column. Compare all three measures before quoting an answer.",
+  "finding":"In 11 of 25 countries, three different groups led on these measures in 2026. Switching between the two measures of growth changed the leader in 21 countries.",
+  "limit":"Eurostat measures use of at least one surveyed AI technology in selected industries. The survey cannot establish a return on investment. The calculation compares published estimates and does not test statistical significance.",
+  "method":"We kept the same 25 EU countries in both periods. A series break excludes the Netherlands. Portugal lacks the 2026 medium rate. We tested the effect of shifting each input by up to 0.05 percentage points in either direction. A rounding warning concerns displayed precision only.",
+  "download":"Save this check as an Evidence Note","use":"Open the JSON in Evidence Note to review or edit the claim. The survey gives years, so the exact observation date stays blank. The publication field records the data update.",
+  "task":"Check the claim before using it in a report.","next":"Editor — confirm the year, population, unit and starting rate. State the measure beside the claim.",
+  "credit":"Ahmadreza Samadi · 29 December 2026 · Exploratory, AI-assisted work without independent review.","data":"Source data","notes":"Methods","site":"Study by firm size","how":"Coverage and limits"
+ },
+ "fa": {
+  "title":"کدام شرکت‌ها در استفاده از هوش مصنوعی پیشتازند؟",
+  "intro":"گزارش می‌گوید یک گروه پیشتاز است. منبع سه نرخ دارد. برای تیتر گزارش کدام عدد را انتخاب می‌کنید؟",
+  "geo":"کشور","time":"دورهٔ مقایسه","pick":"گزارش به کدام پرسش پاسخ می‌دهد؟","guess":"اندازهٔ شرکت را انتخاب کنید تا ادعا را بسنجید.",
+  "questions":["بیشترین سهم در سال پایانی","بیشترین افزایش بر حسب واحد درصد","بیشترین رشد نسبی"],
+  "formulas":["سهم شرکت‌هایی را مقایسه کنید که در سال پایانی از هوش مصنوعی استفاده کرده‌اند.","سهم سال نخست را از سهم سال پایانی کم کنید. اختلاف بر حسب واحد درصد است.","اختلاف دو سهم را بر سهم سال نخست تقسیم و در صد ضرب کنید. اگر سهم اولیه کمتر باشد، رشد نسبی می‌تواند بیشتر باشد."],
+  "labels":["کوچک","متوسط","بزرگ"],"sizes":"اندازهٔ شرکت","unit":"تعداد کارکنان و افراد خوداشتغال در کل شرکت",
+  "gain":"واحد درصد","relative":"رشد نسبی","win":"گروه پیشتاز طبق ارقام منتشرشده","ok":"ارقام این انتخاب را تأیید می‌کنند.","no":"طبق ارقام، گروه دیگری پیشتاز است.",
+  "weak":"گرد کردن می‌تواند در این شاخص نتیجه را به تساوی بکشاند یا گروه پیشتاز را عوض کند. دقت ارقام منتشرشده را در تیتر مشخص کنید.",
+  "help":"نقطه گروه پیشتاز هر ستون را نشان می‌دهد. پیش از نقل پاسخ، هر سه شاخص را مقایسه کنید.",
+  "finding":"در سال ۲۰۲۶ در ۱۱ کشور از ۲۵ کشور، هر شاخص گروه پیشتاز متفاوتی داشت. تغییر معیار رشد، گروه پیشتاز را در ۲۱ کشور عوض کرد.",
+  "limit":"یورواستات استفاده از دست‌کم یک فناوری هوش مصنوعی را در صنایع منتخب می‌سنجد. از این پیمایش نمی‌توان بازده سرمایه‌گذاری را نتیجه گرفت. این مقایسه برآوردهای منتشرشده را بررسی می‌کند و معنی‌داری آماری را نمی‌سنجد.",
+  "method":"در هر دو دوره همان ۲۵ کشور اتحادیهٔ اروپا را بررسی کردیم. هلند به دلیل گسست سری زمانی کنار گذاشته شد. پرتغال برای شرکت‌های متوسط در سال ۲۰۲۶ نرخی ندارد. هر نرخ را تا ۰٫۰۵ واحد درصد بالا و پایین بردیم. هشدار گرد کردن فقط به دقت نمایش ارقام مربوط است.",
+  "download":"ذخیرهٔ بررسی در قالب Evidence Note","use":"برای ویرایش یا بازبینی ادعا فایل JSON را در Evidence Note باز کنید. چون پیمایش فقط سال را مشخص می‌کند، تاریخ دقیق مشاهده خالی است. تاریخ انتشار همان تاریخ به‌روزرسانی داده‌هاست.",
+  "task":"پیش از استفاده در گزارش، ادعا را بررسی کنید.","next":"ویراستار باید سال، جامعه، واحد و نرخ اولیه را بررسی کند و شاخص را کنار ادعا بنویسد.",
+  "credit":"احمدرضا صمدی · ۲۹ دسامبر ۲۰۲۶ · تحلیل اکتشافی با کمک هوش مصنوعی، بدون بازبینی مستقل","data":"داده‌های منبع","notes":"روش بررسی","site":"مطالعهٔ اندازهٔ شرکت","how":"پوشش و محدودیت‌ها"
+ },
+ "ar": {
+  "title":"من يتصدر استخدام الذكاء الاصطناعي؟",
+  "intro":"يقول التقرير إن فئة واحدة تتصدر. يعرض المصدر ثلاث نسب. أي رقم ستختار للعنوان؟",
+  "geo":"البلد","time":"فترة المقارنة","pick":"عن أي سؤال يجيب التقرير؟","guess":"اختر حجم الشركة لفحص الادعاء.",
+  "questions":["أعلى نسبة في السنة الأخيرة","أكبر زيادة بالنقاط المئوية","أسرع نمو نسبي"],
+  "formulas":["قارن نسب الشركات التي استخدمت الذكاء الاصطناعي في السنة الأخيرة.","اطرح نسبة السنة الأولى من نسبة السنة الأخيرة. الفرق بالنقاط المئوية.","اقسم فرق النسبتين على نسبة السنة الأولى واضرب الناتج في مئة. قد يكون النمو النسبي أسرع عندما تكون نسبة البداية أقل."],
+  "labels":["صغيرة","متوسطة","كبيرة"],"sizes":"حجم الشركة","unit":"عدد الموظفين والعاملين لحسابهم الخاص في الشركة بأكملها",
+  "gain":"نقاط مئوية","relative":"نمو نسبي","win":"الفئة المتصدرة وفق الأرقام المنشورة","ok":"تؤيد الأرقام هذا الاختيار.","no":"تضع الأرقام فئة أخرى في الصدارة.",
+  "weak":"قد يؤدي تقريب الأرقام إلى التعادل أو تغير الفئة المتصدرة في هذا المقياس. وضح دقة الأرقام المنشورة في العنوان.",
+  "help":"تشير النقطة إلى الفئة المتصدرة في كل عمود. قارن المقاييس الثلاثة قبل اقتباس الإجابة.",
+  "finding":"في عام ٢٠٢٦ تصدرت كل مقياس فئة مختلفة في ١١ بلدا من أصل ٢٥. وتغيرت الفئة المتصدرة في ٢١ بلدا عند تبديل مقياس النمو.",
+  "limit":"يقيس يوروستات استخدام تقنية واحدة على الأقل من تقنيات الذكاء الاصطناعي المشمولة في قطاعات مختارة. لا يثبت المسح عائدا على الاستثمار. نقارن التقديرات المنشورة دون اختبار الدلالة الإحصائية.",
+  "method":"أبقينا على البلدان نفسها من الاتحاد الأوروبي في الفترتين وعددها ٢٥. استبعدنا هولندا لانقطاع السلسلة. لا تتوفر نسبة الشركات المتوسطة في البرتغال لعام ٢٠٢٦. اختبرنا تغير كل نسبة بما يصل إلى ٠٫٠٥ نقطة مئوية في الاتجاهين. يخص تحذير التقريب دقة العرض فقط.",
+  "download":"احفظ الفحص بصيغة Evidence Note","use":"افتح ملف JSON في Evidence Note لمراجعة الادعاء أو تعديله. يحدد المسح السنوات فقط، لذا يبقى تاريخ الرصد الدقيق فارغا. تاريخ النشر هو تاريخ تحديث البيانات.",
+  "task":"راجع الادعاء قبل استخدامه في التقرير.","next":"على المحرر التحقق من السنة والمجتمع والوحدة ونسبة البداية وذكر المقياس بجانب الادعاء.",
+  "credit":"أحمدرضا صمدي · ٢٩ ديسمبر ٢٠٢٦ · تحليل استكشافي بمساعدة الذكاء الاصطناعي دون مراجعة مستقلة","data":"بيانات المصدر","notes":"المنهجية","site":"دراسة حجم الشركة","how":"النطاق والقيود"
+ }
+}
